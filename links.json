@@ -1,13 +1,10 @@
 {
-    "minicord":  "https://underwear-numerous-skirts-exchanges.trycloudflare.com/",
-    "roguelike":  "https://underwear-numerous-skirts-exchanges.trycloudflare.com//roguelike/",
-    "online":  true,
-    "reason":  null,
-    "updated":  "2026-12-09T12:54:09Z",
-    "version":  "2.37.3",
-    "standalone":  {
-                       "ready":  true,
-                       "minFile":  1
-                   },
-    "note":  "Written by go-online.bat / go-offline.bat - the game hub reads this file. Do not edit by hand."
+    "minicord": "https://victory-arabia-eng-freedom.trycloudflare.com/",
+    "roguelike": "https://victory-arabia-eng-freedom.trycloudflare.com/roguelike/",
+    "online": true,
+    "reason": null,
+    "updated": "2026-12-09T19:34:00Z",
+    "version": "2.37.3",
+    "standalone": { "ready": true, "minFile": 1 },
+    "note": "Pointed at the laptop MiniCord Lite. Update the two URLs after each tunnel restart."
 }
