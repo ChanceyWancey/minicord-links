@@ -1,9 +1,9 @@
 {
-    "minicord": "https://victory-arabia-eng-freedom.trycloudflare.com/",
-    "roguelike": "https://victory-arabia-eng-freedom.trycloudflare.com/roguelike/",
+    "minicord": "https://bigger-competing-recognized-step.trycloudflare.com/",
+    "roguelike": "https://bigger-competing-recognized-step.trycloudflare.com/roguelike/",
     "online": true,
     "reason": null,
-    "updated": "2026-12-09T19:34:00Z",
+    "updated": "2026-12-09T19:52:00Z",
     "version": "2.37.3",
     "standalone": { "ready": true, "minFile": 1 },
     "note": "Pointed at the laptop MiniCord Lite. Update the two URLs after each tunnel restart."
