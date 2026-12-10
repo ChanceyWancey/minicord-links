@@ -1,10 +1,13 @@
 {
-    "minicord": "https://bigger-competing-recognized-step.trycloudflare.com/",
-    "roguelike": "https://bigger-competing-recognized-step.trycloudflare.com/roguelike/",
-    "online": true,
-    "reason": null,
-    "updated": "2026-12-09T19:52:00Z",
-    "version": "2.37.3",
-    "standalone": { "ready": true, "minFile": 1 },
-    "note": "Pointed at the laptop MiniCord Lite. Update the two URLs after each tunnel restart."
+    "minicord":  "https://duck-larry-picking-ensemble.trycloudflare.com/",
+    "roguelike":  "https://duck-larry-picking-ensemble.trycloudflare.com/roguelike/",
+    "online":  true,
+    "reason":  null,
+    "updated":  "2026-12-10T12:43:03Z",
+    "version":  "2.37.3",
+    "standalone":  {
+                       "ready":  true,
+                       "minFile":  1
+                   },
+    "note":  "Written by go-online.bat / go-offline.bat - the game hub reads this file. Do not edit by hand."
 }
