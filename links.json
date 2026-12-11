@@ -1,9 +1,9 @@
 {
-    "minicord":  "https://unit-gospel-lynn-gotta.trycloudflare.com/",
-    "roguelike":  "https://unit-gospel-lynn-gotta.trycloudflare.com/roguelike/",
-    "online":  false,
-    "reason":  "",
-    "updated":  "2026-12-11T16:52:39Z",
+    "minicord":  "https://survey-victor-earrings-successfully.trycloudflare.com/",
+    "roguelike":  "https://survey-victor-earrings-successfully.trycloudflare.com/roguelike/",
+    "online":  true,
+    "reason":  null,
+    "updated":  "2026-12-11T16:57:58Z",
     "version":  "2.37.3",
     "standalone":  {
                        "ready":  true,
