@@ -1,9 +1,9 @@
 {
     "minicord":  "https://unit-gospel-lynn-gotta.trycloudflare.com/",
     "roguelike":  "https://unit-gospel-lynn-gotta.trycloudflare.com/roguelike/",
-    "online":  true,
-    "reason":  null,
-    "updated":  "2026-12-11T12:49:02Z",
+    "online":  false,
+    "reason":  "",
+    "updated":  "2026-12-11T16:52:39Z",
     "version":  "2.37.3",
     "standalone":  {
                        "ready":  true,
